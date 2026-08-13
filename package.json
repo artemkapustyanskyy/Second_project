@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "less": "^4.8.1",
+    "lessc-watcher": "^1.2.2"
+  },
+  "scripts": {
+    "watch:less": "nodemon --legacy-watch --watch less --ext less --delay 100ms --exec \"npm run build:less\""
+  }
+}
