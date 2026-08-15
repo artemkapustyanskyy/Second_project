@@ -328,3 +328,13 @@ footer {
 .color {
   color: white;
 }
+.services {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.information {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
