@@ -1,0 +1,511 @@
+a {
+  font-family: "Poppins";
+  font-weight: 500;
+  color: #1d1613;
+  text-decoration: none;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+header {
+  width: 100%;
+  height: 176px;
+}
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-direction: row;
+  width: 100%;
+  height: 126px;
+  padding: 30px 98px 0px 98px;
+  border-bottom: 1px solid #f6f5f4;
+  box-sizing: border-box;
+}
+.header-wrapper__icons {
+  display: none;
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.search-container_text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 15px;
+  color: #9b9997;
+  font-size: 14px;
+  width: 169px;
+}
+.search-container_image {
+  width: 14px;
+  height: 14px;
+}
+.login-cart-container {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  font-size: 14px;
+  width: 169px;
+}
+.menu {
+  display: flex;
+  height: 50px;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  gap: 35px;
+}
+@media (max-width: 1200px) {
+  header {
+    height: 126px;
+  }
+  .header-wrapper {
+    padding: 30px 45px 0px 45px;
+  }
+  .header-wrapper__icons {
+    display: block;
+    padding-top: 25px;
+  }
+  .search-container_image {
+    display: none;
+  }
+  .search-container_text {
+    display: none;
+  }
+  .login-cart-container {
+    display: none;
+  }
+  .menu {
+    display: none;
+  }
+}
+.main-wrapper {
+  width: 100%;
+  height: 463px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #564034b2 70%;
+  background-image: url("../img/main_2.png"), url("../img/main_1.png");
+  background-size: 100% 463px;
+  flex-direction: column;
+  font-family: "Cormorant Garamond";
+}
+.main-container_title {
+  color: #ffffff;
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 130%;
+}
+.main-container_subtitle {
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 130%;
+  font-style: italic;
+}
+.catalog-container {
+  padding: 130px 98px 0px 98px;
+}
+.catalog-container__items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  width: 100%;
+  padding-bottom: 60px;
+}
+.text-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+}
+.text-container__title {
+  font-family: "Cormorant Garamond";
+  font-size: 30px;
+  font-weight: 700;
+  padding-bottom: 35px;
+}
+.text-container__subtitle {
+  border-bottom: 1px solid #a87b62;
+}
+.offers-container {
+  flex-wrap: wrap;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+}
+.offers-container__text {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  gap: 25px;
+}
+.offers-container__price {
+  font-family: "Poppins";
+  font-size: 14px;
+  font-weight: 700;
+  color: #1d1613;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 15px;
+}
+.number-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  padding-top: 60px;
+  gap: 15px;
+}
+.number-container__other {
+  color: #9b9997;
+}
+.for-tablet {
+  display: none;
+}
+.blog-container {
+  padding: 130px 98px 0px 98px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 35px;
+}
+.blog-entrance-container__title {
+  font-family: "Cormorant Garamond";
+  font-size: 34px;
+  font-weight: 700;
+}
+.blog-entrance-container__subtitle {
+  border-bottom: 1px solid #a87b62;
+}
+.gallery-items {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+  padding-top: 60px;
+  width: 100%;
+}
+.gallery-items-small {
+  display: flex;
+  justify-content: center;
+  align-items: normal;
+  flex-direction: row;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.first-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.small {
+  display: flex;
+  justify-content: normal;
+  align-items: normal;
+  flex-direction: row;
+}
+.small-text {
+  width: 285px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #f0eae4;
+}
+.small-text__date {
+  font-family: "Poppins";
+  font-size: 14px;
+  font-weight: 500;
+  padding-bottom: 25px;
+}
+.small-text__info {
+  font-family: "Cormorant Garamond";
+  font-size: 26px;
+  font-weight: 600;
+  padding-bottom: 50px;
+  text-align: center;
+}
+.small-text__link {
+  border-bottom: 1px solid #a87b62;
+}
+.gallery-items-big {
+  position: relative;
+  width: 570px;
+  height: 630px;
+}
+.big-image {
+  width: 100%;
+  height: 100%;
+}
+.big-text {
+  width: 285px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #f0eae4;
+  position: absolute;
+  right: 0px;
+  bottom: 0px;
+}
+.accordion-wrapper {
+  padding: 130px 98px 0px 98px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.accordion-entrance-title {
+  display: flex;
+  justify-content: center;
+  align-items: normal;
+  flex-direction: row;
+  font-family: "Cormorant Garamond";
+  font-size: 34px;
+  font-weight: 700;
+  padding-bottom: 60px;
+}
+.accordion-container {
+  display: flex;
+  justify-content: center;
+  align-items: normal;
+  flex-direction: row;
+}
+.accordion-item {
+  border: 1px solid #a87b62;
+  width: 970px;
+}
+.accordion-button {
+  height: 112px;
+  font-family: "Poppins";
+  color: #1d1613;
+  font-weight: 500;
+  font-size: 18px;
+  padding: 0px 50px 0px 38px;
+}
+.accordion-body {
+  font-family: "Poppins";
+  color: #1d1613;
+  font-weight: 400;
+  padding-left: 38px;
+  padding-top: 0px;
+}
+.accordion-button:not(.collapsed) {
+  background: none !important;
+  box-shadow: none !important;
+}
+.photos-container {
+  padding: 130px 98px 0px 98px;
+  padding-bottom: 130px;
+}
+.photos-entrance-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 35px;
+}
+.photos-entrance-container__title {
+  font-family: "Cormorant Garamond";
+  font-size: 34px;
+  font-weight: 700;
+}
+.photos-entrance-container__subtitle {
+  border-bottom: 1px solid #a87b62;
+}
+.photos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  padding-top: 60px;
+  gap: 27px;
+}
+.column {
+  display: flex;
+  justify-content: normal;
+  align-items: normal;
+  flex-direction: column;
+  gap: 34px;
+  width: 18%;
+}
+.photos__big {
+  width: 31.3%;
+}
+@media (max-width: 1200px) {
+  .catalog-container {
+    padding: 80px 45px 0px 45px;
+  }
+  .offers-container {
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+  }
+  .offers-container__desktop {
+    display: none;
+  }
+  .for-tablet {
+    display: block;
+  }
+  .number-container__other--adaptive {
+    color: #9b9997;
+  }
+  .gallery-items {
+    flex-wrap: wrap;
+  }
+  .gallery-items-small {
+    flex-direction: column;
+  }
+  .big-image {
+    width: 0px;
+    height: 0px;
+  }
+  .gallery-items-big {
+    display: flex;
+    justify-content: normal;
+    align-items: normal;
+    flex-direction: column;
+    gap: 30px;
+    height: 300px;
+  }
+  .big-image__picture {
+    width: 285px;
+    height: 300px;
+  }
+  .accordion-item {
+    width: 678px;
+  }
+}
+footer {
+  width: 100%;
+  height: 338px;
+  background-color: #000000;
+  padding: 100px 98px 100px 98px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+}
+.footer-container {
+  display: flex;
+  justify-content: normal;
+  align-items: normal;
+  flex-direction: column;
+}
+.footer-container__title {
+  font-family: "Cormorant Garamond";
+  font-weight: 700;
+  font-size: 34px;
+  padding-bottom: 6px;
+}
+.footer-container__subtitle {
+  font-family: "Poppins";
+  font-weight: 400;
+  color: #9b9997;
+  padding-bottom: 25px;
+}
+.email {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: row;
+  width: 500px;
+  border-bottom: 1px solid;
+  height: 50px;
+}
+.email__input {
+  background-color: #000000;
+  padding: 0px;
+  border: 0px;
+  width: 100%;
+  color: white;
+}
+.email__text {
+  width: 90px;
+  color: white;
+}
+.email__image {
+  width: 29px;
+  height: 9px;
+}
+.socials {
+  display: flex;
+  justify-content: normal;
+  align-items: normal;
+  flex-direction: column;
+  gap: 30px;
+}
+.socials__item {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: row;
+  gap: 15px;
+}
+.color {
+  color: white;
+}
+.services {
+  display: flex;
+  justify-content: normal;
+  align-items: normal;
+  flex-direction: column;
+  gap: 30px;
+}
+.information {
+  display: flex;
+  justify-content: normal;
+  align-items: normal;
+  flex-direction: column;
+  gap: 30px;
+}
+.socials__item--facebook {
+  width: 8px;
+  height: 15px;
+}
+.socials__item--instagram {
+  width: 15px;
+  height: 15px;
+}
+.socials__item--pinterest {
+  width: 15px;
+  height: 15px;
+}
+.socials__item--twitter {
+  width: 15px;
+  height: 13px;
+}
+@media (max-width: 1200px) {
+  footer {
+    height: 100%;
+    padding: 60px 45px 60px 45px;
+    justify-content: normal;
+    flex-wrap: wrap;
+    gap: 60px;
+  }
+  .footer-container {
+    width: 100%;
+  }
+}

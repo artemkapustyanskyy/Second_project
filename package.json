@@ -1,9 +1,24 @@
 {
-  "dependencies": {
-    "less": "^4.8.1",
-    "lessc-watcher": "^1.2.2"
-  },
+  "name": "sass-less-project",
+  "version": "1.0.0",
+  "description": "HTML проект с поддержкой SASS и LESS",
+  "main": "index.html",
   "scripts": {
-    "watch:less": "nodemon --legacy-watch --watch less --ext less --delay 100ms --exec \"npm run build:less\""
+    "build:less": "lessc less/main.less css/style.css",
+    "watch:less": "nodemon --legacy-watch --watch less --ext less --delay 100ms --exec \"npm run build:less\"",
+    "dev": "npm run build:less && npm run watch:less"
+  },
+  "keywords": [
+    "sass",
+    "less",
+    "html",
+    "css"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "less": "^4.2.0",
+    "nodemon": "^3.1.14",
+    "sass": "^1.69.5"
   }
 }
