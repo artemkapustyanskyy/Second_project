@@ -4,11 +4,10 @@ footer {
   background-color: #000000;
   padding: 100px 98px 100px 98px;
   color: white;
-  .flex-config();
+  .flex(row, space-between, center);
 }
 .footer-container {
-  display: flex;
-  flex-direction: column;
+  .flex(column);
 }
 .footer-container__title {
   font-family: @family-title;
@@ -23,11 +22,10 @@ footer {
   padding-bottom: 25px;
 }
 .email {
-  display: flex;
+  .flex(row, flex-start, center);
   width: 500px;
   border-bottom: 1px solid;
   height: 50px;
-  align-items: center;
 }
 .email__input {
   background-color: #000000;
@@ -45,24 +43,49 @@ footer {
   height: 9px;
 }
 .socials {
-  display: flex;
-  flex-direction: column;
+  .flex(column);
   gap: 30px;
 }
 .socials__item {
-  display: flex;
+  .flex(row, flex-start, center);
   gap: 15px;
 }
 .color {
   color: white;
 }
 .services {
-  display: flex;
-  flex-direction: column;
+  .flex(column);
   gap: 30px;
 }
 .information {
-  display: flex;
-  flex-direction: column;
+  .flex(column);
   gap: 30px;
+}
+.socials__item--facebook {
+  width: 8px;
+  height: 15px;
+}
+.socials__item--instagram {
+  width: 15px;
+  height: 15px;
+}
+.socials__item--pinterest {
+  width: 15px;
+  height: 15px;
+}
+.socials__item--twitter {
+  width: 15px;
+  height: 13px;
+}
+@media (max-width: 1200px) {
+  footer {
+    height: 100%;
+    padding: 60px 45px 60px 45px;
+    justify-content: normal;
+    flex-wrap: wrap;
+    gap: 60px;
+  }
+  .footer-container {
+    width: 100%;
+  }
 }

@@ -14,21 +14,33 @@ header {
   height: 176px;
 }
 .header-wrapper {
-  width: 100%;
-  height: 126px;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
+  flex-direction: row;
+  width: 100%;
+  height: 126px;
   padding: 30px 98px 0px 98px;
   border-bottom: 1px solid #f6f5f4;
   box-sizing: border-box;
 }
+.header-wrapper__icons {
+  display: none;
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
 .search-container_text {
   display: flex;
+  justify-content: center;
   align-items: center;
+  flex-direction: row;
   gap: 15px;
   color: #9b9997;
   font-size: 14px;
+  width: 169px;
 }
 .search-container_image {
   width: 14px;
@@ -39,6 +51,7 @@ header {
   align-items: center;
   gap: 35px;
   font-size: 14px;
+  width: 169px;
 }
 .menu {
   display: flex;
@@ -49,6 +62,30 @@ header {
   font-size: 16px;
   gap: 35px;
 }
+@media (max-width: 1200px) {
+  header {
+    height: 126px;
+  }
+  .header-wrapper {
+    padding: 30px 45px 0px 45px;
+  }
+  .header-wrapper__icons {
+    display: block;
+    padding-top: 25px;
+  }
+  .search-container_image {
+    display: none;
+  }
+  .search-container_text {
+    display: none;
+  }
+  .login-cart-container {
+    display: none;
+  }
+  .menu {
+    display: none;
+  }
+}
 .main-wrapper {
   width: 100%;
   height: 463px;
@@ -56,7 +93,7 @@ header {
   justify-content: center;
   align-items: center;
   background: #564034b2 70%;
-  background-image: url("img/main_2.png"), url("img/main_1.png");
+  background-image: url("../img/main_2.png"), url("../img/main_1.png");
   background-size: 100% 463px;
   flex-direction: column;
   font-family: "Cormorant Garamond";
@@ -81,13 +118,15 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-direction: row;
   width: 100%;
   padding-bottom: 60px;
 }
 .text-container {
   display: flex;
-  flex-direction: column;
+  justify-content: flex-start;
   align-items: center;
+  flex-direction: column;
   gap: 5px;
 }
 .text-container__title {
@@ -100,10 +139,12 @@ header {
   border-bottom: 1px solid #a87b62;
 }
 .offers-container {
+  flex-wrap: wrap;
   width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-direction: row;
 }
 .offers-container__text {
   display: flex;
@@ -127,11 +168,15 @@ header {
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-direction: row;
   padding-top: 60px;
   gap: 15px;
 }
 .number-container__other {
   color: #9b9997;
+}
+.for-tablet {
+  display: none;
 }
 .blog-container {
   padding: 130px 98px 0px 98px;
@@ -151,26 +196,38 @@ header {
 }
 .gallery-items {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-evenly;
   align-items: center;
+  flex-direction: row;
   padding-top: 60px;
   width: 100%;
 }
 .gallery-items-small {
+  display: flex;
+  justify-content: center;
+  align-items: normal;
+  flex-direction: row;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.first-container {
   display: flex;
   flex-direction: column;
   gap: 30px;
 }
 .small {
   display: flex;
+  justify-content: normal;
+  align-items: normal;
+  flex-direction: row;
 }
 .small-text {
   width: 285px;
   height: 300px;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
+  flex-direction: column;
   background-color: #f0eae4;
 }
 .small-text__date {
@@ -202,9 +259,9 @@ header {
   width: 285px;
   height: 300px;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
+  flex-direction: column;
   background-color: #f0eae4;
   position: absolute;
   right: 0px;
@@ -214,11 +271,14 @@ header {
   padding: 130px 98px 0px 98px;
   display: flex;
   justify-content: center;
+  align-items: center;
   flex-direction: column;
 }
 .accordion-entrance-title {
   display: flex;
   justify-content: center;
+  align-items: normal;
+  flex-direction: row;
   font-family: "Cormorant Garamond";
   font-size: 34px;
   font-weight: 700;
@@ -227,10 +287,31 @@ header {
 .accordion-container {
   display: flex;
   justify-content: center;
+  align-items: normal;
+  flex-direction: row;
 }
 .accordion-item {
   border: 1px solid #a87b62;
   width: 970px;
+}
+.accordion-button {
+  height: 112px;
+  font-family: "Poppins";
+  color: #1d1613;
+  font-weight: 500;
+  font-size: 18px;
+  padding: 0px 50px 0px 38px;
+}
+.accordion-body {
+  font-family: "Poppins";
+  color: #1d1613;
+  font-weight: 400;
+  padding-left: 38px;
+  padding-top: 0px;
+}
+.accordion-button:not(.collapsed) {
+  background: none !important;
+  box-shadow: none !important;
 }
 .photos-container {
   padding: 130px 98px 0px 98px;
@@ -253,20 +334,68 @@ header {
 }
 .photos {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-top: 60px;
   justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  padding-top: 60px;
   gap: 27px;
 }
 .column {
   display: flex;
+  justify-content: normal;
+  align-items: normal;
   flex-direction: column;
   gap: 34px;
   width: 18%;
 }
 .photos__big {
   width: 31.3%;
+}
+@media (max-width: 1200px) {
+  .catalog-container {
+    padding: 80px 45px 0px 45px;
+  }
+  .offers-container {
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+  }
+  .offers-container__desktop {
+    display: none;
+  }
+  .for-tablet {
+    display: block;
+  }
+  .number-container__other--adaptive {
+    color: #9b9997;
+  }
+  .gallery-items {
+    flex-wrap: wrap;
+  }
+  .gallery-items-small {
+    flex-direction: column;
+  }
+  .big-image {
+    width: 0px;
+    height: 0px;
+  }
+  .gallery-items-big {
+    display: flex;
+    justify-content: normal;
+    align-items: normal;
+    flex-direction: column;
+    gap: 30px;
+    height: 300px;
+  }
+  .big-image__picture {
+    width: 285px;
+    height: 300px;
+  }
+  .accordion-item {
+    width: 678px;
+  }
 }
 footer {
   width: 100%;
@@ -277,9 +406,12 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-direction: row;
 }
 .footer-container {
   display: flex;
+  justify-content: normal;
+  align-items: normal;
   flex-direction: column;
 }
 .footer-container__title {
@@ -296,10 +428,12 @@ footer {
 }
 .email {
   display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: row;
   width: 500px;
   border-bottom: 1px solid;
   height: 50px;
-  align-items: center;
 }
 .email__input {
   background-color: #000000;
@@ -318,11 +452,16 @@ footer {
 }
 .socials {
   display: flex;
+  justify-content: normal;
+  align-items: normal;
   flex-direction: column;
   gap: 30px;
 }
 .socials__item {
   display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: row;
   gap: 15px;
 }
 .color {
@@ -330,11 +469,43 @@ footer {
 }
 .services {
   display: flex;
+  justify-content: normal;
+  align-items: normal;
   flex-direction: column;
   gap: 30px;
 }
 .information {
   display: flex;
+  justify-content: normal;
+  align-items: normal;
   flex-direction: column;
   gap: 30px;
+}
+.socials__item--facebook {
+  width: 8px;
+  height: 15px;
+}
+.socials__item--instagram {
+  width: 15px;
+  height: 15px;
+}
+.socials__item--pinterest {
+  width: 15px;
+  height: 15px;
+}
+.socials__item--twitter {
+  width: 15px;
+  height: 13px;
+}
+@media (max-width: 1200px) {
+  footer {
+    height: 100%;
+    padding: 60px 45px 60px 45px;
+    justify-content: normal;
+    flex-wrap: wrap;
+    gap: 60px;
+  }
+  .footer-container {
+    width: 100%;
+  }
 }

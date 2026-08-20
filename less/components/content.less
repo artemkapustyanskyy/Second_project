@@ -2,14 +2,12 @@
   padding: @padding-default;
 }
 .catalog-container__items {
-  .flex-config();
+  .flex(row, space-between, center);
   width: 100%;
   padding-bottom: 60px;
 }
 .text-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  .flex(column, flex-start, center);
   gap: 5px;
 }
 .text-container__title {
@@ -22,13 +20,13 @@
   border-bottom: @border-underlining;
 }
 .offers-container {
+  flex-wrap: wrap;
   width: 100%;
-  .flex-config();
+  .flex(row, space-between, center);
 }
 
 .offers-container__text {
-  .flex-config();
-  flex-direction: column;
+  .flex(column, space-between, center);
   gap: 25px;
 }
 .offers-container__price {
@@ -36,26 +34,23 @@
   font-size: 14px;
   font-weight: 700;
   color: @color-default;
-  .flex-config();
-  flex-direction: column;
+  .flex(column, space-between, center);
   padding-top: 15px;
 }
 .number-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  .flex(row, center, center);
   padding-top: 60px;
   gap: 15px;
 }
 .number-container__other {
   color: #9b9997;
 }
+.for-tablet {
+  display: none;
+}
 .blog-container {
   padding: @padding-default;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
+  .flex(column, center, center);
   gap: 35px;
 }
 .blog-entrance-container__title {
@@ -67,25 +62,27 @@
   border-bottom: @border-underlining;
 }
 .gallery-items {
-  .flex-config();
+  .flex(row, space-evenly, center);
   padding-top: 60px;
   width: 100%;
 }
 .gallery-items-small {
+  .flex(row, center);
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.first-container {
   display: flex;
   flex-direction: column;
   gap: 30px;
 }
 .small {
-  display: flex;
+  .flex();
 }
 .small-text {
   width: 285px;
   height: 300px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+  .flex(column, center, center);
   background-color: #f0eae4;
 }
 .small-text__date {
@@ -116,10 +113,7 @@
 .big-text {
   width: 285px;
   height: 300px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+  .flex(column, center, center);
   background-color: #f0eae4;
   position: absolute;
   right: 0px;
@@ -127,35 +121,47 @@
 }
 .accordion-wrapper {
   padding: @padding-default;
-  display: flex;
-  justify-content: center;
-  flex-direction: column;
+  .flex(column, center, center);
 }
 .accordion-entrance-title {
-  display: flex;
-  justify-content: center;
+  .flex(row, center);
   font-family: @family-title;
   font-size: 34px;
   font-weight: 700;
   padding-bottom: 60px;
 }
 .accordion-container {
-  display: flex;
-  justify-content: center;
+  .flex(row, center);
 }
 .accordion-item {
   border: @border-underlining;
   width: 970px;
+}
+.accordion-button {
+  height: 112px;
+  font-family: @family-default;
+  color: @color-default;
+  font-weight: 500;
+  font-size: 18px;
+  padding: 0px 50px 0px 38px;
+}
+.accordion-body {
+  font-family: @family-default;
+  color: @color-default;
+  font-weight: 400;
+  padding-left: 38px;
+  padding-top: 0px;
+}
+.accordion-button:not(.collapsed) {
+  background: none !important;
+  box-shadow: none !important;
 }
 .photos-container {
   padding: @padding-default;
   padding-bottom: 130px;
 }
 .photos-entrance-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
+  .flex(column, center, center);
   gap: 35px;
 }
 .photos-entrance-container__title {
@@ -167,17 +173,59 @@
   border-bottom: @border-underlining;
 }
 .photos {
-  .flex-config();
+  .flex(row, center, center);
   padding-top: 60px;
-  justify-content: center;
   gap: 27px;
 }
 .column {
-  display: flex;
-  flex-direction: column;
+  .flex(column);
   gap: 34px;
   width: 18%;
 }
 .photos__big {
   width: 31.3%;
+}
+
+@media (max-width: 1200px) {
+  .catalog-container {
+    padding: 80px 45px 0px 45px;
+  }
+  .offers-container {
+    gap: 15px;
+    .flex(row, center, center);
+  }
+  .offers-container__desktop {
+    display: none;
+  }
+  .for-tablet {
+    display: block;
+  }
+  .number-container__other--adaptive {
+    color: #9b9997;
+  }
+  .gallery-items {
+    flex-wrap: wrap;
+  }
+  .gallery-items-small {
+    flex-direction: column;
+  }
+  .big-image {
+    width: 0px;
+    height: 0px;
+  }
+  .gallery-items-big {
+    display: flex;
+    justify-content: normal;
+    align-items: normal;
+    flex-direction: column;
+    gap: 30px;
+    height: 300px;
+  }
+  .big-image__picture {
+    width: 285px;
+    height: 300px;
+  }
+  .accordion-item {
+    width: 678px;
+  }
 }

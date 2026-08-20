@@ -1,5 +1,6 @@
-.flex-config () {
+.flex (@direction:row, @justify:normal, @align:normal) {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  justify-content: @justify;
+  align-items: @align;
+  flex-direction: @direction;
 }

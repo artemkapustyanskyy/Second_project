@@ -21,22 +21,26 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <header>
       <div class="header-wrapper">
+        <img class="header-wrapper__icons" src="img/three_stripes.png" />
         <div class="search-container">
           <a class="search-container_text" href="#">
             <img class="search-container_image" src="img/loupe.png" />Type here
             to search
           </a>
         </div>
-        <img src="img/logo.png" />
+        <div class="logo">
+          <img src="img/logo.png" />
+        </div>
         <div class="login-cart-container">
           <a href="#">Login</a>
           <a href="#">Cart 0</a>
         </div>
+        <img class="header-wrapper__icons" src="img/bag.png" />
       </div>
       <ul class="menu">
         <li><a href="#">What’s new</a></li>
@@ -73,13 +77,13 @@
           >
           <span class="offers-container__price">$ 115</span>
         </li>
-        <li>
+        <li class="offers-container__desktop">
           <a href="#" class="offers-container__text"
             ><img src="img/jewel3.png" />Gold chain</a
           >
           <span class="offers-container__price">$ 215</span>
         </li>
-        <li>
+        <li class="offers-container__desktop">
           <a href="#" class="offers-container__text"
             ><img src="img/jewel4.png" />Galaxy earrings</a
           >
@@ -90,6 +94,15 @@
         <li><a href="#">1</a></li>
         <li><a class="number-container__other" href="#">2</a></li>
         <li><a class="number-container__other" href="#">3</a></li>
+        <li class="for-tablet">
+          <a class="number-container__other--adaptive" href="#">4</a>
+        </li>
+        <li class="for-tablet">
+          <a class="number-container__other--adaptive" href="#">5</a>
+        </li>
+        <li class="for-tablet">
+          <a class="number-container__other--adaptive" href="#">6</a>
+        </li>
       </ul>
     </div>
     <div class="blog-container">
@@ -98,33 +111,35 @@
 
       <div class="gallery-items">
         <div class="gallery-items-small">
-          <div class="small">
-            <img src="img/gallery-first.png" />
-            <div class="small-text">
-              <span class="small-text__date">September 30, 2019</span>
-              <span class="small-text__info"
-                >How to care for your jewellery</span
-              >
-              <a class="small-text__link" href="#">Read Article</a>
+          <div class="first-container">
+            <div class="small">
+              <img src="img/gallery-first.png" />
+              <div class="small-text">
+                <span class="small-text__date">September 30, 2019</span>
+                <span class="small-text__info"
+                  >How to care for your jewellery</span
+                >
+                <a class="small-text__link" href="#">Read Article</a>
+              </div>
+            </div>
+            <div class="small">
+              <div class="small-text">
+                <span class="small-text__date">September 23, 2019</span>
+                <span class="small-text__info">Power of crystals</span>
+                <a class="small-text__link" href="#">Read Article</a>
+              </div>
+              <img src="img/gallery-second.png" />
             </div>
           </div>
-          <div class="small">
-            <div class="small-text">
-              <span class="small-text__date">September 23, 2019</span>
-              <span class="small-text__info">Power of crystals</span>
+          <div class="gallery-items-big">
+            <div class="big-image">
+              <img class="big-image__picture" src="img/gallery-third.png" />
+            </div>
+            <div class="big-text">
+              <span class="small-text__date">September 16, 2019</span>
+              <span class="small-text__info">AW 19 trends</span>
               <a class="small-text__link" href="#">Read Article</a>
             </div>
-            <img src="img/gallery-second.png" />
-          </div>
-        </div>
-        <div class="gallery-items-big">
-          <div class="big-image">
-            <img src="img/gallery-third.png" />
-          </div>
-          <div class="big-text">
-            <span class="small-text__date">September 16, 2019</span>
-            <span class="small-text__info">AW 19 trends</span>
-            <a class="small-text__link" href="#">Read Article</a>
           </div>
         </div>
       </div>
@@ -132,30 +147,29 @@
     <div class="accordion-wrapper">
       <p class="accordion-entrance-title">Frequently asked questions</p>
       <div class="accordion-container">
-        <div class="accordion" id="accordionPanelsStayOpenExample">
+        <div class="accordion" id="accordionExample">
           <div class="accordion-item">
             <h2 class="accordion-header">
               <button
                 class="accordion-button"
                 type="button"
                 data-bs-toggle="collapse"
-                data-bs-target="#panelsStayOpen-collapseOne"
+                data-bs-target="#collapseOne"
                 aria-expanded="true"
-                aria-controls="panelsStayOpen-collapseOne"
+                aria-controls="collapseOne"
               >
                 What materials are the jewellery made of?
               </button>
             </h2>
             <div
-              id="panelsStayOpen-collapseOne"
+              id="collapseOne"
               class="accordion-collapse collapse show"
+              data-bs-parent="#accordionExample"
             >
               <div class="accordion-body">
-                <p>
-                  Our jewellerry is made of solid gold, silver or leather. Also,
-                  some jewellery contains precious and semiprecious stones and
-                  crystals.
-                </p>
+                Our jewellerry is made of solid gold, silver or leather. Also,
+                some jewellery contains precious and semiprecious stones and
+                crystals.
               </div>
             </div>
           </div>
@@ -165,27 +179,22 @@
                 class="accordion-button collapsed"
                 type="button"
                 data-bs-toggle="collapse"
-                data-bs-target="#panelsStayOpen-collapseTwo"
+                data-bs-target="#collapseTwo"
                 aria-expanded="false"
-                aria-controls="panelsStayOpen-collapseTwo"
+                aria-controls="collapseTwo"
               >
                 Which countries do you deliver to?
               </button>
             </h2>
             <div
-              id="panelsStayOpen-collapseTwo"
+              id="collapseTwo"
               class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
             >
               <div class="accordion-body">
-                <strong>This is the second item’s accordion body.</strong> It is
-                hidden by default, until the collapse plugin adds the
-                appropriate classes that we use to style each element. These
-                classes control the overall appearance, as well as the showing
-                and hiding via CSS transitions. You can modify any of this with
-                custom CSS or overriding our default variables. It’s also worth
-                noting that just about any HTML can go within the
-                <code>.accordion-body</code>, though the transition does limit
-                overflow.
+                Our jewellerry is made of solid gold, silver or leather. Also,
+                some jewellery contains precious and semiprecious stones and
+                crystals.
               </div>
             </div>
           </div>
@@ -195,27 +204,22 @@
                 class="accordion-button collapsed"
                 type="button"
                 data-bs-toggle="collapse"
-                data-bs-target="#panelsStayOpen-collapseThree"
+                data-bs-target="#collapseThree"
                 aria-expanded="false"
-                aria-controls="panelsStayOpen-collapseThree"
+                aria-controls="collapseThree"
               >
                 What are the payment methods?
               </button>
             </h2>
             <div
-              id="panelsStayOpen-collapseThree"
+              id="collapseThree"
               class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
             >
               <div class="accordion-body">
-                <strong>This is the third item’s accordion body.</strong> It is
-                hidden by default, until the collapse plugin adds the
-                appropriate classes that we use to style each element. These
-                classes control the overall appearance, as well as the showing
-                and hiding via CSS transitions. You can modify any of this with
-                custom CSS or overriding our default variables. It’s also worth
-                noting that just about any HTML can go within the
-                <code>.accordion-body</code>, though the transition does limit
-                overflow.
+                Our jewellerry is made of solid gold, silver or leather. Also,
+                some jewellery contains precious and semiprecious stones and
+                crystals.
               </div>
             </div>
           </div>
@@ -225,27 +229,22 @@
                 class="accordion-button collapsed"
                 type="button"
                 data-bs-toggle="collapse"
-                data-bs-target="#panelsStayOpen-collapseThree"
+                data-bs-target="#collapseFour"
                 aria-expanded="false"
-                aria-controls="panelsStayOpen-collapseThree"
+                aria-controls="collapseFour"
               >
                 Can I return the jewellery if it didn’t fit me?
               </button>
             </h2>
             <div
-              id="panelsStayOpen-collapseThree"
+              id="collapseFour"
               class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
             >
               <div class="accordion-body">
-                <strong>This is the third item’s accordion body.</strong> It is
-                hidden by default, until the collapse plugin adds the
-                appropriate classes that we use to style each element. These
-                classes control the overall appearance, as well as the showing
-                and hiding via CSS transitions. You can modify any of this with
-                custom CSS or overriding our default variables. It’s also worth
-                noting that just about any HTML can go within the
-                <code>.accordion-body</code>, though the transition does limit
-                overflow.
+                Our jewellerry is made of solid gold, silver or leather. Also,
+                some jewellery contains precious and semiprecious stones and
+                crystals.
               </div>
             </div>
           </div>
@@ -296,28 +295,40 @@
       <ul class="information">
         <li><a class="color" href="#">About CH</a></li>
         <li><a class="color" href="#">Stores & Hours</a></li>
-        <li><a class="color" href="#"></a>Jobs</li>
-        <li><a class="color" href="#"></a>Contact Us</li>
+        <li><a class="color" href="#">Jobs</a></li>
+        <li><a class="color" href="#">Contact Us</a></li>
       </ul>
       <ul class="socials">
         <li>
           <a class="socials__item color" href="#"
-            ><img src="img/facebook.png" />Fecebook</a
+            ><img
+              class="socials__item--facebook"
+              src="img/facebook.png"
+            />Fecebook</a
           >
         </li>
         <li>
           <a class="socials__item color" href="#"
-            ><img src="img/insta.png" />Instagram</a
+            ><img
+              class="socials__item--instagram"
+              src="img/insta.png"
+            />Instagram</a
           >
         </li>
         <li>
           <a class="socials__item color" href="#"
-            ><img src="img/pinterest.png" />Pinterest</a
+            ><img
+              class="socials__item--pinterest"
+              src="img/pinterest.png"
+            />Pinterest</a
           >
         </li>
         <li>
           <a class="socials__item color" href="#"
-            ><img src="img/twitter.png" />Twitter</a
+            ><img
+              class="socials__item--twitter"
+              src="img/twitter.png"
+            />Twitter</a
           >
         </li>
       </ul>
