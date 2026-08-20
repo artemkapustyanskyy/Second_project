@@ -509,3 +509,100 @@ footer {
     width: 100%;
   }
 }
+.main-wrapper-second {
+  width: 100%;
+  height: 261px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #564034b2 70%;
+  background-image: url("../img/main_2.png"), url("../img/main_3.png");
+  background-size: 100% 463px;
+  flex-direction: column;
+  font-family: "Cormorant Garamond";
+}
+.main-container-second_title {
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 130%;
+}
+.main-container-second_subtitle {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 130%;
+  font-style: italic;
+}
+.full-catalog {
+  display: flex;
+  padding: 130px 98px 0px 98px;
+  padding-top: 80px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #f6f5f4;
+}
+.accordion-wrapper-second {
+  display: flex;
+  justify-content: normal;
+  align-items: normal;
+  flex-direction: column;
+}
+.accordion-item-additions {
+  border: 1px solid #a87b62;
+  width: 250px;
+}
+.accordion-button-additions {
+  height: 68px;
+  font-family: "Poppins";
+  color: #1d1613;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 0px 25px 0px 25px;
+}
+.accordion-body-additions {
+  font-family: "Poppins";
+  color: #1d1613;
+  font-weight: 400;
+  padding-left: 38px;
+  padding-top: 0px;
+}
+.full-catalog-container {
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+  row-gap: 40px;
+}
+.full-catalog-container__text {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  gap: 25px;
+}
+.full-catalog-container__price {
+  font-family: "Poppins";
+  font-size: 14px;
+  font-weight: 700;
+  color: #1d1613;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 15px;
+}
+.switcher {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 98px 80px 398px;
+}
+.number-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 15px;
+}
+.number-wrapper__other {
+  color: #9b9997;
+}
