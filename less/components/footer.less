@@ -1,0 +1,91 @@
+footer {
+  width: 100%;
+  height: 338px;
+  background-color: #000000;
+  padding: 100px 98px 100px 98px;
+  color: white;
+  .flex(row, space-between, center);
+}
+.footer-container {
+  .flex(column);
+}
+.footer-container__title {
+  font-family: @family-title;
+  font-weight: 700;
+  font-size: 34px;
+  padding-bottom: 6px;
+}
+.footer-container__subtitle {
+  font-family: @family-default;
+  font-weight: 400;
+  color: #9b9997;
+  padding-bottom: 25px;
+}
+.email {
+  .flex(row, flex-start, center);
+  width: 500px;
+  border-bottom: 1px solid;
+  height: 50px;
+}
+.email__input {
+  background-color: #000000;
+  padding: 0px;
+  border: 0px;
+  width: 100%;
+  color: white;
+}
+.email__text {
+  width: 90px;
+  color: white;
+}
+.email__image {
+  width: 29px;
+  height: 9px;
+}
+.socials {
+  .flex(column);
+  gap: 30px;
+}
+.socials__item {
+  .flex(row, flex-start, center);
+  gap: 15px;
+}
+.color {
+  color: white;
+}
+.services {
+  .flex(column);
+  gap: 30px;
+}
+.information {
+  .flex(column);
+  gap: 30px;
+}
+.socials__item--facebook {
+  width: 8px;
+  height: 15px;
+}
+.socials__item--instagram {
+  width: 15px;
+  height: 15px;
+}
+.socials__item--pinterest {
+  width: 15px;
+  height: 15px;
+}
+.socials__item--twitter {
+  width: 15px;
+  height: 13px;
+}
+@media (max-width: 1200px) {
+  footer {
+    height: 100%;
+    padding: 60px 45px 60px 45px;
+    justify-content: normal;
+    flex-wrap: wrap;
+    gap: 60px;
+  }
+  .footer-container {
+    width: 100%;
+  }
+}
